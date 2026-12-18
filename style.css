@@ -1,0 +1,95 @@
+/* سيارات: خلفية فحمية وتفاصيل سماوية، وتصميم رياضي. */
+:root{--bg:#0d1820;--surface:#152530;--ink:#f2f7fa;--muted:#b9cbd5;--line:#314753;--accent:#54d1eb;--button-text:#071b25;--hero-ink:#fff;--hero-label:#95e9fa;--veil:linear-gradient(270deg,rgba(5,15,24,.92),rgba(5,15,24,.14));--radius:10px;--strip:#203a48;--strip-text:#fff;--footer:#081119;--footer-text:#d8e6ed}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;line-height:1.75;background:var(--bg);color:var(--ink);font-size:16px}
+a{text-decoration:none;color:inherit}
+img{width:100%;max-width:100%;display:block;object-fit:cover}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1140px,92%);margin-inline:auto}
+.header{background:var(--surface);border-bottom:1px solid var(--line)}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;min-height:84px;gap:22px}
+.brand{display:flex;flex-direction:column;line-height:1.2}
+.brand-name{font-size:1.4rem;font-weight:bold}
+.brand-en{font:700 12px/1.7 Arial;letter-spacing:.16em;direction:ltr;color:var(--accent)}
+nav{display:flex;gap:28px;flex-wrap:wrap}
+nav a{padding-block:24px 20px;border-bottom:3px solid transparent;font-weight:bold}
+nav a[aria-current="page"],nav a:hover{border-color:var(--accent);color:var(--accent)}
+.hero{position:relative;display:grid;align-items:center;isolation:isolate;min-height:540px;overflow:hidden}
+.hero-image{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.hero:after{content:"";position:absolute;inset:0;background:var(--veil);z-index:-1}
+.hero-inner{padding-block:65px;color:var(--hero-ink)}
+.eyebrow{font:700 13px/1.6 Arial;letter-spacing:.13em;direction:ltr;text-align:right;color:var(--accent);margin:0 0 9px}
+.hero .eyebrow{color:var(--hero-label)}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(2.4rem,5vw,4.5rem);line-height:1.25;margin-bottom:21px}
+h2{font-size:clamp(1.45rem,2.5vw,2rem);line-height:1.35;margin-bottom:14px}
+h3{font-size:1.2rem;margin-bottom:8px}
+.hero-sub{max-width:430px;font-size:1.15rem;margin-bottom:26px}
+.button{display:inline-block;padding:12px 25px;background:var(--accent);color:var(--button-text);border:1px solid var(--accent);font-weight:bold;border-radius:var(--radius);text-align:center}
+.button:hover{filter:brightness(1.15)}
+.introduction{display:grid;grid-template-columns:.8fr 1.2fr;align-items:center;gap:34px;padding-block:45px 32px;border-bottom:1px solid var(--line)}
+.introduction p{margin:0;color:var(--muted)}
+.showcase{padding-block:35px 60px}
+.section-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:19px}
+.section-heading h2{margin:0}
+.section-heading a,.card-link{color:var(--accent);font-weight:bold;text-decoration:underline;text-underline-offset:4px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card,.panel{border:1px solid var(--line);background:var(--surface);overflow:hidden;border-radius:var(--radius)}
+.card img{height:210px}
+.card-content{padding:24px}
+.card-content p:not(.eyebrow){color:var(--muted)}
+.cta-strip{background:var(--strip);color:var(--strip-text)}
+.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:32px}
+.cta-inner p,.cta-inner h2{margin-bottom:5px}
+footer{background:var(--footer);color:var(--footer-text)}
+.footer-row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-block:23px;font-size:.88rem}
+footer a{text-decoration:underline}
+.page-title{padding-block:48px 30px;border-bottom:1px solid var(--line);margin-bottom:28px}
+.page-title h1{font-size:clamp(2rem,4vw,3.5rem)}
+.page-title p:last-child{color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center;padding-block:14px 30px}
+.about-grid img{height:380px;border-radius:var(--radius)}
+.about-grid li{margin-block:6px}
+.details,.contact-info{padding-block:25px 45px}
+.table-scroll{overflow-x:auto}
+table{border-collapse:collapse;background:var(--surface);width:100%;margin-bottom:12px}
+th,td{border:1px solid var(--line);padding:13px;text-align:right}
+th{background:var(--strip);color:var(--strip-text)}
+.contact-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:24px;align-items:start;margin-bottom:25px}
+form.panel{display:grid;gap:9px;padding:26px}
+label{font-weight:bold}
+input,select,textarea{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:var(--radius);width:100%;min-width:0;padding:11px;margin-bottom:7px}
+textarea{resize:vertical}
+#result{color:var(--accent);font-weight:bold;min-height:1.6em;margin:0}
+.summary img{height:240px}
+.summary-body{padding:25px}
+.bill{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--line);padding:13px 0}
+.total{color:var(--accent);font-size:1.13rem}
+.summary-body>p:last-child{color:var(--muted);font-size:.9rem;margin:10px 0 0}
+.contact-info a{overflow-wrap:anywhere}
+.contact-info{border-top:1px solid var(--line)}
+@media(max-width:760px){
+  .nav-bar{flex-direction:column;gap:2px;padding-top:15px}
+  nav{gap:18px;justify-content:center}
+  nav a{padding-block:10px;font-size:.9rem}
+  .hero{min-height:460px}
+  .introduction,.cards,.about-grid,.contact-grid{grid-template-columns:1fr;gap:17px}
+  .hero-inner{padding-block:50px}
+  .about-grid img{height:230px}
+  .cta-inner{flex-direction:column;align-items:start}
+  .card-content,form.panel,.summary-body{padding:18px}
+  .bill{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* واجهة سيارات: عنوان بارز وكروت ذات سطح داكن. */
+.auto .hero{min-height:550px}
+.auto .hero-inner h1{font-weight:900}
+.auto .brand-name{color:var(--accent)}
+.auto .card img{height:230px}
+.auto .card:hover{border-color:var(--accent)}
+.auto .introduction{border-right:4px solid var(--accent);padding-right:18px;margin-top:30px}
+.auto .button{font-weight:800}
+@media(max-width:760px){.auto .hero{min-height:460px}}

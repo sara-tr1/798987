@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التواصل | تويوتا العراق</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="auto">
+  <header class="header">
+    <div class="wrap nav-bar">
+      <a class="brand" href="index.html"><span class="brand-name">تويوتا العراق</span><span class="brand-en">TOYOTA IRAQ</span></a>
+      <nav aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="contact.html" aria-current="page">التواصل</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="wrap page-title"><p class="eyebrow">CONTACT</p><h1>اطلب عرض سعر</h1><p>محاكاة تعليمية للأسعار والاستفسارات، لا يوجد حجز أو شراء فعلي.</p></section>
+    <section class="wrap contact-grid">
+      <form id="inquiry" class="panel">
+        <h2>تفاصيل الطلب التجريبي</h2>
+        <label for="product">السيارة المطلوبة</label><select id="product" required><option value="corolla" data-price="28500000" data-img="corolla.jpg">Toyota Corolla</option><option value="camry" data-price="42000000" data-img="camry.jpg">Toyota Camry</option><option value="landcruiser" data-price="95000000" data-img="landcruiser.jpg">Toyota Land Cruiser</option></select>
+        <label for="qty">الكمية</label><input id="qty" type="number" min="1" max="9" value="1" required>
+        <label for="name">الاسم التجريبي</label><input id="name" type="text" minlength="2" required placeholder="اسم تجريبي">
+        <label for="email">البريد الإلكتروني التجريبي</label><input id="email" type="email" required placeholder="name@example.com">
+        <label for="subject">الموضوع</label><input id="subject" type="text" value="استفسار تعليمي" required>
+        <label for="message">الرسالة</label><textarea id="message" rows="4" required minlength="5" placeholder="اكتب استفسارك"></textarea>
+        <button type="submit" class="button">إنشاء قسيمة تجريبية</button><p id="result" role="status" aria-live="polite"></p>
+      </form>
+      <div class="panel summary">
+        <img id="preview" src="corolla.jpg" alt="صورة توضيحية للخيار المحدد">
+        <div class="summary-body"><p class="eyebrow">عرض سعر تعليمي</p><h2 id="chosen">Toyota Corolla</h2>
+          <div class="bill"><span>سعر الوحدة (افتراضي)</span><strong id="price"></strong></div>
+          <div class="bill total"><span>الإجمالي التجريبي</span><strong id="total" aria-live="polite"></strong></div>
+          <p>الأسعار غير رسمية، مخصصة لتجربة JavaScript فقط.</p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap contact-info"><h2>معلومات التواصل الرسمية</h2>
+      <div><p><strong>العنوان:</strong> معرض SAS المعتمد، البصرة، الزبير، طريق البصرة بعد المدينة الرياضية، العراق</p><p><strong>الهاتف:</strong> <a dir="ltr" href="tel:6000">6000</a></p><p><strong>البريد:</strong> <a href="mailto:info@sas.iq">info@sas.iq</a></p></div>
+      <a class="card-link" href="https://www.toyota.iq/english/dealers">مصدر بيانات التواصل</a>
+    </section>
+  </main>
+  <footer><div class="wrap footer-row"><span>TOYOTA IRAQ • مشروع تعليمي مستقل وغير رسمي</span><span>الصور توضيحية مولّدة · <a href="https://www.toyota.iq/english/">الموقع الرسمي</a></span></div></footer>
+</body>
+</html>
